@@ -1,0 +1,10 @@
+.vscode
+obj/*/*.o
+obj/*/*/*.o
+obj/*.o
+bin/game
+bin/game.exe
+bin/tests
+bin/tests.exe
+docs/build
+log.txt
